@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./css/calculator.css">
+</head>
+<body>
+    <main class="calculator-wrapper">
+        <header class="calculator-header">
+            <a class="back-link" href="./index.html" aria-label="Back to home">← Home</a>
+            <h1>Calculator</h1>
+        </header>
+        <section class="calculator" role="application" aria-label="Basic calculator">
+            <div class="display" aria-live="polite" aria-atomic="true">
+                <output id="previous-operand" class="previous-operand"></output>
+                <output id="current-operand" class="current-operand">0</output>
+            </div>
+            <div class="keys">
+                <button class="key span-2" data-action="clear" aria-label="Clear">AC</button>
+                <button class="key" data-action="delete" aria-label="Delete">DEL</button>
+                <button class="key operator" data-operator="/" aria-label="Divide">÷</button>
+
+                <button class="key" data-number="7">7</button>
+                <button class="key" data-number="8">8</button>
+                <button class="key" data-number="9">9</button>
+                <button class="key operator" data-operator="*" aria-label="Multiply">×</button>
+
+                <button class="key" data-number="4">4</button>
+                <button class="key" data-number="5">5</button>
+                <button class="key" data-number="6">6</button>
+                <button class="key operator" data-operator="-" aria-label="Subtract">−</button>
+
+                <button class="key" data-number="1">1</button>
+                <button class="key" data-number="2">2</button>
+                <button class="key" data-number="3">3</button>
+                <button class="key operator" data-operator="+" aria-label="Add">+</button>
+
+                <button class="key span-2" data-number="0">0</button>
+                <button class="key" data-number=".">.</button>
+                <button class="key equals" data-action="equals" aria-label="Equals">=</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="./js/calculator.js"></script>
+</body>
+</html>
